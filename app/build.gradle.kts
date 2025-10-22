@@ -34,6 +34,7 @@ dependencies {
     implementation(libs.siv.mode)
     implementation(libs.commons.net)
     implementation(libs.conscrypt)
+    implementation(libs.tink)
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
